@@ -1,5 +1,4 @@
 import React from 'react'
-
 import Homepage from './pages/Homepage'
 import {BrowserRouter, Routes , Route} from 'react-router-dom'
 import Accomodation from './pages/Accomodation'
