@@ -44,9 +44,3 @@ body{
 }
 
 }
-
-
-git rm -r --cached .
-git add .
-git commit -m "fix: explicit casing update for Linux build"
-git push origin main
