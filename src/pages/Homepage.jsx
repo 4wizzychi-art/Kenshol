@@ -8,7 +8,7 @@ import token from '../images/token-branded_card.png'
 import Check from '../components/Check'
 import Guest from '../components/guest'
 import Rooms from '../components/Rooms'
-import Gallery from '../components/Gallery'
+import Gallery from '../components/Gallery.jsx'
 import GuestStories from '../components/GuestStories'
 import Footer from '../components/Footer'
 
